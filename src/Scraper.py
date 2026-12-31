@@ -57,16 +57,3 @@ def web_scrape(Basic_URL: str, num_of_pages: int) -> None:
             GPU_data.writerow([g, p, l])
 
 web_scrape(Basic_URL, num_of_pages)
-
-
-
-
-
-
-
- 
-
-
-
-
-
